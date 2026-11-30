@@ -32,9 +32,42 @@
   .band p { color: var(--text-mid); margin: 0 0 16px; }
   .band .big { font-family: 'Playfair Display', serif; font-size: 1.5rem; line-height: 1.4; color: var(--navy); }
   .band .more { color: var(--green); font-weight: 600; }
-  .ads { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
-  .ads img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); }
   @media (max-width: 780px) { .band { grid-template-columns: 1fr; } }
+
+  /* Large logo in the hero, on a white disc so it reads on navy */
+  .hero-logo {
+    width: 100%; max-width: 340px; aspect-ratio: 1/1; justify-self: center;
+    background: #fff; border-radius: 50%; display: grid; place-items: center;
+    border: 4px solid rgba(76,175,80,.75);
+    box-shadow: 0 0 0 10px rgba(76,175,80,.14), 0 24px 56px rgba(0,0,0,.4);
+  }
+  .hero-logo img { width: 74%; height: auto; display: block; }
+  @media (max-width: 780px) { .hero-logo { order: -1; max-width: 240px; } }
+
+  /* Full-width service card */
+  .card.wide { grid-column: 1 / -1; }
+
+  /* Advert slideshow: no library, swipeable, pauses on interaction */
+  .slides { position: relative; max-width: 420px; justify-self: center; width: 100%; }
+  .slides-track {
+    display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+    border-radius: 8px; border: 1px solid var(--border); scrollbar-width: none;
+  }
+  .slides-track::-webkit-scrollbar { display: none; }
+  .slides-track img { flex: 0 0 100%; width: 100%; height: auto; display: block; scroll-snap-align: start; }
+  .slides-btn {
+    position: absolute; top: calc(50% - 30px); width: 38px; height: 38px; border-radius: 50%;
+    border: 1px solid var(--border); background: rgba(255,255,255,.92); color: var(--navy);
+    font-size: 24px; line-height: 1; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  }
+  .slides-btn:hover { background: var(--green); color: #fff; }
+  .slides-btn.prev { left: -19px; }
+  .slides-btn.next { right: -19px; }
+  .slides-dots { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
+  .slides-dots button { width: 10px; height: 10px; border-radius: 50%; border: 0; padding: 0; background: #c8c4be; cursor: pointer; }
+  .slides-dots button[aria-current="true"] { background: var(--green-light); }
+  @media (max-width: 600px) { .slides-btn { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .slides-track { scroll-behavior: auto; } }
 
   /* Retainer tiers */
   .tier { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 30px 26px; position: relative; }
@@ -107,7 +140,7 @@
 </nav>
 
 <!-- HERO -->
-<header class="hero center">
+<header class="hero">
   <div class="hero-inner">
     <div class="hero-text">
       <span class="pill">Small businesses and charities</span>
@@ -119,6 +152,7 @@
         <a class="btn btn-secondary" href="#how">See how it works</a>
       </div>
     </div>
+    <div class="hero-logo"><img src="/assets/Geek%20in%20a%20Cape.png" alt="Geek in a Cape logo: 'Spiring Solutions"></div>
   </div>
 </header>
 
@@ -133,6 +167,7 @@
       <div class="card"><h3>Patient IT support and mentoring</h3><p>Ring me when something breaks or stops making sense. I fix it, and I show you how it works.</p></div>
       <div class="card"><h3>Tailored training and digital literacy</h3><p>Short, practical sessions for you and your team, pitched at your level, not a textbook's.</p></div>
       <div class="card"><h3>AI and future-proofing</h3><p>What AI can do for a small organisation, what it cannot, and how to use it safely. I completed the Oxford AI Programme at Saïd Business School.</p></div>
+      <div class="card wide"><h3>Embarking on new projects</h3><p>A new system, a move to new software, or an event to organise. I scope it with you first, before anything is bought. Then I help you see it through.</p></div>
     </div>
     <p class="centre"><em>Affordable retainers, from a friendly tech advisor who already knows you and your organisation.</em></p>
   </div>
@@ -150,9 +185,18 @@
         <p>I work with people who want more from their tech, or want to manage it better, but do not know where to start. Friendly advice you can trust, from someone who is not a salesperson.</p>
         <p><a class="more" href="#contact">Charity or community group? Ask about not-for-profit rates →</a></p>
       </div>
-      <div class="ads">
-        <img src="/assets/ads/6.png" alt="Too small for a tech department? Too big to do it alone?">
-        <img src="/assets/ads/4.png" alt="I keep my client list small. That's the point.">
+      <div class="slides" role="region" aria-roledescription="carousel" aria-label="Geek in a Cape adverts">
+        <div class="slides-track">
+          <img src="/assets/ads/6.png" width="760" height="760" alt="Too small for a tech department? Too big to do it alone?">
+          <img src="/assets/ads/4.png" width="760" height="760" loading="lazy" alt="I keep my client list small. That's the point.">
+          <img src="/assets/ads/3.png" width="760" height="760" loading="lazy" alt="The tech advisor who knows your business">
+          <img src="/assets/ads/1.png" width="760" height="760" loading="lazy" alt="Technology sorted. Quietly, reliably, without jargon.">
+          <img src="/assets/ads/2.png" width="760" height="760" loading="lazy" alt="Good technology advice is four things">
+          <img src="/assets/ads/5.png" width="760" height="760" loading="lazy" alt="What if you had a geek you could just ask?">
+        </div>
+        <button class="slides-btn prev" type="button" aria-label="Previous advert">‹</button>
+        <button class="slides-btn next" type="button" aria-label="Next advert">›</button>
+        <div class="slides-dots"></div>
       </div>
     </div>
   </div>
@@ -301,6 +345,40 @@
 </footer>
 
 <script>
+// Advert slideshow. Auto-advances every 6s; stops for good once someone
+// interacts, pauses on hover, and never auto-advances for reduced motion.
+(function () {
+  var root = document.querySelector('.slides');
+  if (!root) return;
+  var track = root.querySelector('.slides-track');
+  var slides = track.children, dots = root.querySelector('.slides-dots');
+  var i = 0, timer = null, stopped = false, scrollT;
+  for (var n = 0; n < slides.length; n++) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('aria-label', 'Show advert ' + (n + 1));
+    b.addEventListener('click', (function (k) { return function () { stop(); go(k); }; })(n));
+    dots.appendChild(b);
+  }
+  function go(n) { i = (n + slides.length) % slides.length; track.scrollTo({ left: i * track.clientWidth }); }
+  function mark() {
+    i = Math.round(track.scrollLeft / track.clientWidth);
+    for (var n = 0; n < dots.children.length; n++) dots.children[n].setAttribute('aria-current', n === i ? 'true' : 'false');
+  }
+  function play() { if (!stopped && !timer) timer = setInterval(function () { go(i + 1); }, 6000); }
+  function pause() { clearInterval(timer); timer = null; }
+  function stop() { stopped = true; pause(); }
+  root.querySelector('.prev').addEventListener('click', function () { stop(); go(i - 1); });
+  root.querySelector('.next').addEventListener('click', function () { stop(); go(i + 1); });
+  track.addEventListener('pointerdown', stop);
+  track.addEventListener('touchstart', stop, { passive: true });
+  track.addEventListener('scroll', function () { clearTimeout(scrollT); scrollT = setTimeout(mark, 80); });
+  root.addEventListener('mouseenter', pause);
+  root.addEventListener('mouseleave', play);
+  root.addEventListener('focusin', stop);
+  mark();
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) play();
+})();
+
 // Tag enquiries from tracked links, e.g. geekinacape.com/business/?ref=qr-flyer
 (function () {
   var ref = (new URLSearchParams(window.location.search).get('ref') || '')
