@@ -40,7 +40,11 @@
   .callout h2 { text-align: left; margin-bottom: 18px; }
   .callout p:not(.eyebrow) { color: var(--text-dark); margin: 0 0 16px; }
   .callout .trust { margin-top: 24px; background: var(--white); border-left: 4px solid var(--green); border-radius: 8px; padding: 20px 24px; }
-  .callout .trust p { margin: 0; }
+  .callout .trust p.trust-lead { margin: 0 0 12px; font-weight: 600; color: var(--navy); }
+  .trust ul { list-style: none; margin: 0; padding: 0; }
+  .trust li { position: relative; padding-left: 30px; margin: 0 0 10px; color: var(--text-dark); }
+  .trust li:last-child { margin-bottom: 0; }
+  .trust li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: var(--green); font-weight: 700; font-size: 1.1em; }
   @media (max-width: 600px) { .callout { padding: 30px 22px; } }
 
   /* Quick advice link */
@@ -174,7 +178,18 @@
       <h2>Needing help for <em>a loved one?</em></h2>
       <p>You cannot be there every time something goes wrong. I can.</p>
       <p>Ring me on their behalf. Tell me what has been happening, and I will visit them, sort it out, and explain it in a way that makes sense to them. If you would like, I will let you know how it went.</p>
-      <div class="trust"><p>Letting someone into a home and onto its devices takes trust, so here is how I work. I try not to know your passwords. If I do need one, I ask you, or the family member who looks after it. I use it for the job in hand and never keep a copy. I only open what I need to, and I ask first. I will never ask for bank or card details, and I will never ring you out of the blue. You are welcome to have a family member with you, or on the phone. And for peace of mind, I spent 25 years working in schools, with safeguarding training and enhanced DBS checks throughout. I am also insured for the work I do.</p></div>
+      <div class="trust">
+        <p class="trust-lead">Letting someone into a home and onto its devices takes trust. Here is how I work:</p>
+        <ul>
+          <li>I try not to know your passwords. If I do need one, I ask you, or the family member who looks after it, and never keep a copy.</li>
+          <li>I only open what I need to, and I ask first.</li>
+          <li>I will never ask for bank or card details.</li>
+          <li>I will never ring you out of the blue.</li>
+          <li>Family members or friends are warmly encouraged to join us, in person or by phone. It is helpful for everyone.</li>
+          <li>I spent 25 years working in schools, with safeguarding training and enhanced DBS checks throughout.</li>
+          <li>I am insured for the work I do.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
