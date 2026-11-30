@@ -1,4 +1,4 @@
-# Do not Disallow /notes/: search engines must be able to read its
+# Do not Disallow /quick-advice/: search engines must be able to read its
 # noindex tag, or they may index the bare address anyway.
 User-agent: *
 Allow: /

@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!--
   HIDDEN PAGE: not in the nav, footer or sitemap, and marked noindex.
-  To launch: add <li><a href="/notes/">Quick advice</a></li> to the nav on each page,
+  To launch: add <li><a href="/quick-advice/">Quick advice</a></li> to the nav on each page,
   change the Coming soon button on home-users/ to a link here,
   change robots below to "index, follow", add a canonical tag, and add
-  https://geekinacape.com/notes/ to sitemap.xml.
+  https://geekinacape.com/quick-advice/ to sitemap.xml.
 -->
 <meta name="robots" content="noindex, nofollow">
 <!-- Google tag (gtag.js) -->
@@ -26,7 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=2026-11-30">
 <style>
-  /* ── PAGE-SPECIFIC: Notes ── */
+  /* ── PAGE-SPECIFIC: Quick advice ── */
 
   /* Collapsible notes */
   .notes-list { max-width: 780px; margin: 0 auto; }
@@ -89,7 +89,7 @@
 </head>
 <body>
 
-<!-- NAV (Notes is deliberately not listed) -->
+<!-- NAV (Quick advice is deliberately not listed until launch) -->
 <nav>
   <a class="logo" href="/"><img src="/assets/Geek%20in%20a%20Cape.png" alt="Geek in a Cape logo"><span>Geek in a Cape</span></a>
   <ul>
@@ -109,7 +109,7 @@
       <p>Short, plain-English answers to the things people ask me most. A few minutes at a time. No hurry.</p>
       <p>Tap a question to open it. Print it or send it to someone who needs it.</p>
     </div>
-    <div class="hero-art"><img src="/assets/notes-illustration.svg" width="400" height="400" alt="Drawing of a phone showing a green safety shield, a speech bubble with a question mark, and a lightbulb"></div>
+    <div class="hero-art"><img src="/assets/quick-advice-illustration.svg" width="400" height="400" alt="Drawing of a phone showing a green safety shield, a speech bubble with a question mark, and a lightbulb"></div>
   </div>
 </header>
 
@@ -269,7 +269,7 @@
     <h3 class="form-title">Or send a message</h3>
     <form action="https://formspree.io/f/mzdylweg" method="POST">
       <input type="hidden" name="source" id="source" value="">
-      <input type="hidden" name="_subject" id="subject" value="New enquiry from geekinacape.com (Notes)">
+      <input type="hidden" name="_subject" id="subject" value="New enquiry from geekinacape.com (Quick advice)">
       <div><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="How should I address you?" required></div>
       <div><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="your@email.com" required></div>
       <div><label for="enquiry">Who is it for?</label>
@@ -286,7 +286,7 @@
   </div>
 </section>
 
-<!-- FOOTER (Notes is deliberately not listed) -->
+<!-- FOOTER (Quick advice is deliberately not listed until launch) -->
 <footer>
   <p>Geek in a Cape · 'Spiring Solutions</p>
   <p>Serving Shaftesbury, Gillingham, Mere, Tisbury, Salisbury and the villages around them.</p>
@@ -355,7 +355,7 @@
   window.addEventListener('hashchange', openFromHash);
 })();
 
-// Tag enquiries from tracked links, e.g. geekinacape.com/notes/?ref=qr-flyer
+// Tag enquiries from tracked links, e.g. geekinacape.com/quick-advice/?ref=qr-flyer
 (function () {
   var ref = (new URLSearchParams(window.location.search).get('ref') || '')
     .replace(/[^a-z0-9-]/gi, '').slice(0, 40);

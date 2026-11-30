@@ -4,7 +4,7 @@
 
    Covers: variables, base, nav, buttons, sections, hero,
    cards, steps, testimonials, FAQ, contact block, footer.
-   Used by: index.html, business/, home-users/, notes/,
+   Used by: index.html, business/, home-users/, quick-advice/,
    terms-of-engagement.html.
 
    Page-specific styles stay inline in each HTML file.
@@ -118,7 +118,7 @@ h2 em { font-style: normal; color: var(--green); }
   box-shadow: 0 0 0 10px rgba(76,175,80,.14), 0 24px 56px rgba(0,0,0,.4);
 }
 
-/* Hero drawing in a round frame (home users, notes) */
+/* Hero drawing in a round frame (home users, quick advice) */
 .hero-art {
   width: 100%; max-width: 340px; aspect-ratio: 1/1; justify-self: center;
   border-radius: 50%; overflow: hidden; background: var(--cream);
