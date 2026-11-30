@@ -40,7 +40,12 @@
   .callout h2 { text-align: left; margin-bottom: 18px; }
   .callout p:not(.eyebrow) { color: var(--text-dark); margin: 0 0 16px; }
   .callout .trust { margin-top: 24px; background: var(--white); border-left: 4px solid var(--green); border-radius: 8px; padding: 20px 24px; }
-  .callout .trust p.trust-lead { margin: 0 0 12px; font-weight: 600; color: var(--navy); }
+  .trust summary { cursor: pointer; list-style: none; position: relative; padding-right: 32px; font-weight: 600; color: var(--navy); }
+  .trust summary::-webkit-details-marker { display: none; }
+  .trust summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; border-radius: 50%; background: var(--green-pale); color: var(--green); font-weight: 700; line-height: 24px; text-align: center; }
+  .trust[open] summary::after { content: "\2212"; }
+  .trust summary:focus-visible { outline: 3px solid var(--green-light); outline-offset: 4px; border-radius: 4px; }
+  .trust[open] summary { margin-bottom: 14px; }
   .trust ul { list-style: none; margin: 0; padding: 0; }
   .trust li { position: relative; padding-left: 30px; margin: 0 0 10px; color: var(--text-dark); }
   .trust li:last-child { margin-bottom: 0; }
@@ -178,8 +183,8 @@
       <h2>Needing help for <em>a loved one?</em></h2>
       <p>You cannot be there every time something goes wrong. I can.</p>
       <p>Ring me on their behalf. Tell me what has been happening, and I will visit them, sort it out, and explain it in a way that makes sense to them. If you would like, I will let you know how it went.</p>
-      <div class="trust">
-        <p class="trust-lead">Letting someone into a home and onto its devices takes trust. Here is how I work:</p>
+      <details class="trust">
+        <summary>Letting someone into a home and onto its devices takes trust. Here is how I work.</summary>
         <ul>
           <li>I try not to know your passwords. If I do need one, I ask you, or the family member who looks after it, and never keep a copy.</li>
           <li>I only open the apps and files I need to, and I ask first.</li>
@@ -189,7 +194,7 @@
           <li>I spent 25 years working in schools, with safeguarding training and enhanced DBS checks throughout.</li>
           <li>I am fully insured, with professional indemnity and public liability cover.</li>
         </ul>
-      </div>
+      </details>
     </div>
   </div>
 </section>
