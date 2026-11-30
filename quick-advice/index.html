@@ -3,14 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!--
-  HIDDEN PAGE: not in the nav, footer or sitemap, and marked noindex.
-  To launch: add <li><a href="/quick-advice/">Quick advice</a></li> to the nav on each page,
-  change the Coming soon button on home-users/ to a link here,
-  change robots below to "index, follow", add a canonical tag, and add
-  https://geekinacape.com/quick-advice/ to sitemap.xml.
--->
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://geekinacape.com/quick-advice/">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HHY5SQGRER"></script>
 <script>
@@ -20,7 +14,12 @@
   gtag('config', 'G-HHY5SQGRER');
 </script>
 <title>Common Issues, Quick Advice | Geek in a Cape</title>
-<meta name="description" content="Short, plain-English answers to everyday technology questions, from Toby at Geek in a Cape.">
+<meta name="description" content="Plain-English answers to common tech problems: scam texts, Wi-Fi, passwords, printers, lost files and more. Quick advice from Toby at Geek in a Cape, Shaftesbury.">
+<meta property="og:title" content="Common Issues, Quick Advice | Geek in a Cape">
+<meta property="og:description" content="Plain-English answers to common tech problems, from Toby at Geek in a Cape.">
+<meta property="og:url" content="https://geekinacape.com/quick-advice/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://geekinacape.com/assets/Geek%20in%20a%20Cape.png">
 <link rel="icon" type="image/png" href="/assets/Geek%20in%20a%20Cape.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
@@ -89,13 +88,14 @@
 </head>
 <body>
 
-<!-- NAV (Quick advice is deliberately not listed until launch) -->
+<!-- NAV -->
 <nav>
   <a class="logo" href="/"><img src="/assets/Geek%20in%20a%20Cape.png" alt="Geek in a Cape logo"><span>Geek in a Cape</span></a>
   <ul>
     <li><a href="/">Welcome</a></li>
     <li><a href="/business/">Small business and charity</a></li>
     <li><a href="/home-users/">Home users</a></li>
+    <li><a class="current" aria-current="page" href="/quick-advice/">Quick advice</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -348,7 +348,7 @@
   </div>
 </section>
 
-<!-- FOOTER (Quick advice is deliberately not listed until launch) -->
+<!-- FOOTER -->
 <footer>
   <p>Geek in a Cape · 'Spiring Solutions</p>
   <p>Serving Shaftesbury, Gillingham, Mere, Tisbury, Salisbury and the villages around them.</p>

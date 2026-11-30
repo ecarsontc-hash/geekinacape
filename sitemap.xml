@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- /quick-advice/ is left out on purpose until it launches. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://geekinacape.com/</loc>
@@ -11,6 +10,10 @@
   </url>
   <url>
     <loc>https://geekinacape.com/home-users/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://geekinacape.com/quick-advice/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>

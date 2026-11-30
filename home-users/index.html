@@ -43,12 +43,10 @@
   .placeholder { margin-top: 20px; border: 2px dashed var(--border); border-radius: 8px; padding: 22px; text-align: center; color: var(--text-light); font-size: 15px; background: rgba(255,255,255,.6); }
   @media (max-width: 600px) { .callout { padding: 30px 22px; } }
 
-  /* Quick advice teaser */
-  .teaser { text-align: center; border: 2px dashed var(--border); border-radius: 10px; padding: 40px 30px; }
+  /* Quick advice link */
+  .teaser { text-align: center; border: 1px solid var(--border); border-radius: 10px; padding: 40px 30px; background: var(--cream); }
   .teaser h2 { margin-bottom: 16px; }
   .teaser p:not(.eyebrow) { color: var(--text-mid); max-width: 560px; margin: 0 auto 24px; }
-  .btn.soon { background: var(--green-pale); color: var(--green); cursor: default; }
-  .btn.soon:hover { transform: none; }
 
   /* Why me */
   .why p:not(.eyebrow) { color: var(--text-mid); }
@@ -99,6 +97,7 @@
     <li><a href="/">Welcome</a></li>
     <li><a href="/business/">Small business and charity</a></li>
     <li><a class="current" aria-current="page" href="/home-users/">Home users</a></li>
+    <li><a href="/quick-advice/">Quick advice</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -213,15 +212,14 @@
   </div>
 </section>
 
-<!-- QUICK ADVICE TEASER -->
-<!-- At launch: change the "Coming soon" span to <a class="btn btn-primary" href="/quick-advice/">Read the quick advice</a> -->
+<!-- QUICK ADVICE -->
 <section class="alt" id="quick-advice">
   <div class="narrow">
     <div class="teaser">
       <p class="eyebrow">Try it yourself</p>
       <h2>Common issues, <em>quick advice</em></h2>
       <p>Short, plain-English answers to the things people ask me most. Try the first steps yourself, then ring me if you would like a hand.</p>
-      <span class="btn soon" aria-disabled="true">Coming soon</span>
+      <a class="btn btn-primary" href="/quick-advice/">Read the quick advice</a>
     </div>
   </div>
 </section>
