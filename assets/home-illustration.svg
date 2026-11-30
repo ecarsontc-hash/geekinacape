@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Drawing of a kitchen table with a laptop on a family video call, a phone with a safety tick, a mug of tea, and Wi-Fi</title>
+  <!-- Palette: navy #1B3A5C, navy-light #2a5080, green #2E7D32, green-light #4CAF50,
+       green-pale #e8f5e9, cream #FAFAF7, Logo Grey #E6E6E6 -->
+
+  <!-- Wall and floor -->
+  <rect width="400" height="400" fill="#FAFAF7"/>
+  <rect y="300" width="400" height="100" fill="#E6E6E6"/>
+
+  <!-- Window -->
+  <rect x="236" y="56" width="104" height="88" rx="6" fill="#e8f5e9" stroke="#1B3A5C" stroke-width="5"/>
+  <line x1="288" y1="58" x2="288" y2="142" stroke="#1B3A5C" stroke-width="4"/>
+  <line x1="238" y1="100" x2="338" y2="100" stroke="#1B3A5C" stroke-width="4"/>
+  <circle cx="318" cy="78" r="9" fill="#4CAF50" opacity=".55"/>
+
+  <!-- Wi-Fi -->
+  <g fill="none" stroke="#4CAF50" stroke-width="9" stroke-linecap="round">
+    <path d="M58 116 Q110 66 162 116"/>
+    <path d="M77 135 Q110 104 143 135"/>
+    <path d="M95 153 Q110 140 125 153"/>
+  </g>
+  <circle cx="110" cy="168" r="7" fill="#4CAF50"/>
+
+  <!-- Table -->
+  <rect x="26" y="285" width="348" height="16" rx="4" fill="#1B3A5C"/>
+  <rect x="58" y="300" width="13" height="84" rx="2" fill="#1B3A5C"/>
+  <rect x="329" y="300" width="13" height="84" rx="2" fill="#1B3A5C"/>
+
+  <!-- Laptop with a video call -->
+  <rect x="118" y="168" width="154" height="104" rx="8" fill="#1B3A5C"/>
+  <rect x="128" y="178" width="134" height="84" rx="4" fill="#e8f5e9"/>
+  <rect x="133" y="183" width="61" height="74" rx="3" fill="#FAFAF7"/>
+  <circle cx="163.5" cy="210" r="11" fill="#2E7D32"/>
+  <path d="M145 252 a18.5 18.5 0 0 1 37 0 z" fill="#2E7D32"/>
+  <rect x="198" y="183" width="59" height="74" rx="3" fill="#FAFAF7"/>
+  <circle cx="227.5" cy="215" r="9" fill="#4CAF50"/>
+  <path d="M213 252 a14.5 14.5 0 0 1 29 0 z" fill="#4CAF50"/>
+  <path d="M102 272 H288 L278 285 H112 Z" fill="#2a5080"/>
+
+  <!-- Speech bubble with a tick -->
+  <rect x="276" y="158" width="52" height="36" rx="13" fill="#2E7D32"/>
+  <path d="M284 190 L278 204 L296 192 Z" fill="#2E7D32"/>
+  <path d="M291 176 l7 7 l14 -14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Phone with a safety shield -->
+  <rect x="46" y="226" width="40" height="59" rx="7" fill="#1B3A5C"/>
+  <rect x="51" y="233" width="30" height="44" rx="3" fill="#FAFAF7"/>
+  <path d="M66 240 l10 4 v8 c0 6.5 -4.5 11 -10 13 c-5.5 -2 -10 -6.5 -10 -13 v-8 z" fill="#4CAF50"/>
+  <path d="M61.5 252.5 l3.2 3.2 l6.3 -6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Mug of tea -->
+  <path d="M306 236 q-7 -8 0 -16 t0 -16" fill="none" stroke="#2a5080" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+  <path d="M321 236 q-7 -8 0 -16 t0 -16" fill="none" stroke="#2a5080" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+  <path d="M334 254 q15 0 15 12 t-15 12" fill="none" stroke="#2E7D32" stroke-width="6"/>
+  <rect x="298" y="244" width="37" height="41" rx="5" fill="#2E7D32"/>
+</svg>
