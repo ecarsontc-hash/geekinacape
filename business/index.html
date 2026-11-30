@@ -12,11 +12,11 @@
   gtag('config', 'G-HHY5SQGRER');
 </script>
 <title>IT Support for Small Businesses &amp; Charities in Dorset | Geek in a Cape</title>
-<meta name="description" content="Honest, impartial IT support and technology advice for small businesses and charities in Dorset, Wiltshire and the South West. Someone you can ring, who knows how you work.">
+<meta name="description" content="Honest, impartial IT support, technology and AI advice for small businesses and charities in Dorset, Wiltshire and the South West. Someone you can ring, who knows how you work.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://geekinacape.com/business/">
 <meta property="og:title" content="IT Support for Small Businesses &amp; Charities in Dorset | Geek in a Cape">
-<meta property="og:description" content="Honest, impartial IT support and technology advice for small businesses and charities. Someone you can ring, who knows how you work.">
+<meta property="og:description" content="Honest, impartial IT support, technology and AI advice for small businesses and charities. Someone you can ring, who knows how you work.">
 <meta property="og:url" content="https://geekinacape.com/business/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://geekinacape.com/assets/Geek%20in%20a%20Cape.png">
@@ -46,6 +46,19 @@
 
   /* Full-width service card */
   .card.wide { grid-column: 1 / -1; }
+
+  /* Hero credential line */
+  .hero p.cred { display: flex; align-items: center; gap: 12px; font-size: .95rem; font-weight: 600; color: #fff; margin-top: 20px; }
+  .hero p.cred img { width: 46px; height: 46px; border-radius: 50%; flex: none; box-shadow: 0 0 0 2px #fff; }
+
+  /* AI section */
+  .ai { background: var(--green-pale); }
+  .ai-head { display: grid; grid-template-columns: 1fr 180px; gap: 40px; align-items: center; margin: 0 0 36px; }
+  .ai-head h2, .ai-head .eyebrow { text-align: left; }
+  .ai-head p:not(.eyebrow) { color: var(--text-mid); margin: 0 0 14px; }
+  .ai-head img { width: 180px; height: 180px; border-radius: 50%; display: block; }
+  .ai .card { background: var(--white); }
+  @media (max-width: 780px) { .ai-head { grid-template-columns: 1fr; } .ai-head img { order: -1; width: 140px; height: 140px; margin: 0 auto; } .ai-head h2, .ai-head .eyebrow { text-align: center; } }
 
   /* Advert slideshow: no library, swipeable, pauses on interaction */
   .slides { position: relative; max-width: 420px; justify-self: center; width: 100%; }
@@ -117,7 +130,17 @@
     { "@type": "AdministrativeArea", "name": "Dorset" },
     { "@type": "AdministrativeArea", "name": "Wiltshire" }
   ],
-  "founder": { "@type": "Person", "name": "Toby Carson" },
+  "founder": {
+    "@type": "Person",
+    "name": "Toby Carson",
+    "jobTitle": "Trusted Tech Advisor",
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Oxford Artificial Intelligence Programme",
+      "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Saïd Business School, University of Oxford" }
+    }
+  },
+  "knowsAbout": ["IT support", "Computer help", "Technology advice", "Artificial intelligence", "AI policy for small organisations", "Google Workspace", "Digital skills training"],
   "priceRange": "££",
   "sameAs": [
     "https://www.linkedin.com/in/toby-carson-63144135",
@@ -148,6 +171,7 @@
       <h1>Too big to do it yourself. <em>Too small for your own tech department.</em></h1>
       <p>Honest IT support and technology advice for small businesses and charities across Dorset, Wiltshire and the South West.</p>
       <p>Someone you can ring, who already knows how you work.</p>
+      <p class="cred"><img src="/assets/OxfordAIBadge.png" width="46" height="46" alt="">Oxford Saïd AI Programme · 25 years in education</p>
       <div class="cta">
         <a class="btn btn-primary" href="#contact">Reach out for a free chat</a>
         <a class="btn btn-secondary" href="#how">See how it works</a>
@@ -167,10 +191,30 @@
       <div class="card"><h3>Streamlining messy workflows</h3><p>Spreadsheets, forms, emails and paper that do not talk to each other. I join them up, using tools you already pay for.</p></div>
       <div class="card"><h3>Patient IT support and mentoring</h3><p>Ring me when something breaks or stops making sense. I fix it, and I show you how it works.</p></div>
       <div class="card"><h3>Tailored training and digital literacy</h3><p>Short, practical sessions for you and your team, pitched at your level, not a textbook's.</p></div>
-      <div class="card"><h3>AI and future-proofing</h3><p>What AI can do for a small organisation, what it cannot, and how to use it safely. I completed the Oxford AI Programme at Saïd Business School.</p></div>
+      <div class="card"><h3>AI and future-proofing</h3><p>What AI can do for a small organisation, what it cannot, and how to use it safely. <a href="#ai">More on AI below</a>.</p></div>
       <div class="card wide"><h3>Embarking on new projects</h3><p>A new system, a move to new software, or an event to organise. I scope it with you first, before anything is bought. Then I help you see it through.</p></div>
     </div>
     <p class="centre"><em>Affordable retainers, from a friendly tech advisor who already knows you and your organisation.</em></p>
+  </div>
+</section>
+
+<!-- AI -->
+<section class="ai static" id="ai">
+  <div class="wrap">
+    <div class="ai-head">
+      <div>
+        <p class="eyebrow">AI for small organisations</p>
+        <h2>AI, <em>without the hype</em></h2>
+        <p>Everyone is talking about AI. Most small teams do not know where to start, or whether they should.</p>
+        <p>I completed the Oxford Artificial Intelligence Programme at Saïd Business School. I can tell you plainly what AI is good for in an organisation your size, and what it is not.</p>
+      </div>
+      <img src="/assets/OxfordAIBadge.png" width="180" height="180" alt="University of Oxford, Saïd Business School Online Programme badge">
+    </div>
+    <div class="three">
+      <div class="card"><h3>Where it helps</h3><p>Drafting letters and newsletters, summarising long documents, and taking the drudge out of admin. Often with tools you already pay for.</p></div>
+      <div class="card"><h3>Where it does not</h3><p>Anything that needs judgement, facts nobody has checked, or private details you would not hand to a stranger.</p></div>
+      <div class="card"><h3>Using it safely</h3><p>A short, plain AI policy, so your team knows what is fine, what is not, and why.</p></div>
+    </div>
   </div>
 </section>
 
