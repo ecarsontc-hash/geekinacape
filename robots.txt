@@ -1,0 +1,6 @@
+# Do not Disallow /notes/: search engines must be able to read its
+# noindex tag, or they may index the bare address anyway.
+User-agent: *
+Allow: /
+
+Sitemap: https://geekinacape.com/sitemap.xml
