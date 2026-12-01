@@ -23,15 +23,15 @@
 <link rel="icon" type="image/png" href="/assets/img/logo-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=2026-12-01b">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=2026-12-01c">
 <style>
   /* ── PAGE-SPECIFIC: Small business and charity ── */
 
   /* Who I help: text beside ad images */
   .band { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
   .band p { color: var(--text-mid); margin: 0 0 16px; }
-  .band .big { font-family: 'Playfair Display', serif; font-size: 1.5rem; line-height: 1.4; color: var(--navy); }
+  .band .big { font-family: 'Playfair Display', 'Playfair Fallback', serif; font-size: 1.5rem; line-height: 1.4; color: var(--navy); }
   .band .more { color: var(--green); font-weight: 600; }
   @media (max-width: 780px) { .band { grid-template-columns: 1fr; } }
 
@@ -87,7 +87,7 @@
   .tier { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 30px 26px; position: relative; }
   .tier.featured { border: 2px solid var(--green); }
   .tier .flag { position: absolute; top: -12px; left: 24px; background: var(--green); color: #fff; font-size: 12px; letter-spacing: .12em; font-weight: 600; padding: 3px 12px; border-radius: 12px; }
-  .tier h3 { font-family: 'Playfair Display', serif; color: var(--navy); font-size: 1.5rem; margin: 0; }
+  .tier h3 { font-family: 'Playfair Display', 'Playfair Fallback', serif; color: var(--navy); font-size: 1.5rem; margin: 0; }
   .tier .hrs { color: var(--green); font-weight: 600; margin: 0 0 14px; }
   .tier p { margin: 0 0 12px; color: var(--text-mid); }
   .centre { text-align: center; margin-top: 30px; }
@@ -97,7 +97,7 @@
   /* Case studies */
   .case { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 30px 28px; }
   .case .tagline { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--green); font-weight: 600; margin: 0 0 6px; }
-  .case h3 { font-family: 'Playfair Display', serif; color: var(--navy); font-size: 1.35rem; margin: 0 0 14px; }
+  .case h3 { font-family: 'Playfair Display', 'Playfair Fallback', serif; color: var(--navy); font-size: 1.35rem; margin: 0 0 14px; }
   .case h4 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--text-light); margin: 14px 0 4px; }
   .case p { margin: 0; color: var(--text-mid); font-size: 16px; line-height: 1.6; }
   .case a { color: var(--green); font-weight: 600; }
