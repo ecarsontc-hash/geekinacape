@@ -3,3 +3,8 @@
 DO_NOT_UPLOAD_HERE
 ._DO_NOT_UPLOAD_HERE
 ._public_html
+
+_brief/
+CLAUDE.md
+.DS_Store
+._*

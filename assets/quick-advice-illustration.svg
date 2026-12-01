@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Drawing of a phone showing a green safety shield, a speech bubble with a question mark, and a lightbulb</title>
+  <!-- Palette: navy #1B3A5C, navy-light #2a5080, green #2E7D32, green-light #4CAF50,
+       green-pale #e8f5e9, cream #FAFAF7, Logo Grey #E6E6E6 -->
+
+  <rect width="400" height="400" fill="#FAFAF7"/>
+  <rect y="318" width="400" height="82" fill="#E6E6E6"/>
+
+  <!-- Lightbulb -->
+  <g stroke="#4CAF50" stroke-width="5" stroke-linecap="round">
+    <line x1="82" y1="72" x2="82" y2="58"/>
+    <line x1="48" y1="86" x2="38" y2="76"/>
+    <line x1="116" y1="86" x2="126" y2="76"/>
+    <line x1="36" y1="118" x2="22" y2="118"/>
+    <line x1="128" y1="118" x2="142" y2="118"/>
+  </g>
+  <circle cx="82" cy="118" r="30" fill="#4CAF50"/>
+  <path d="M70 140 h24 v14 h-24 z" fill="#4CAF50"/>
+  <rect x="68" y="152" width="28" height="18" rx="4" fill="#1B3A5C"/>
+  <line x1="72" y1="161" x2="92" y2="161" stroke="#2a5080" stroke-width="3"/>
+
+  <!-- Phone -->
+  <ellipse cx="200" cy="322" rx="92" ry="9" fill="#d4d4d4"/>
+  <rect x="134" y="66" width="132" height="246" rx="20" fill="#1B3A5C"/>
+  <rect x="146" y="90" width="108" height="196" rx="6" fill="#e8f5e9"/>
+  <rect x="180" y="76" width="40" height="6" rx="3" fill="#2a5080"/>
+  <rect x="184" y="294" width="32" height="8" rx="4" fill="#2a5080"/>
+  <!-- Shield with tick -->
+  <path d="M200 112 l40 15 v32 c0 26 -18 43 -40 51 c-22 -8 -40 -25 -40 -51 v-32 z" fill="#4CAF50"/>
+  <path d="M182 160 l13 13 l25 -26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Lines of text -->
+  <rect x="162" y="226" width="76" height="8" rx="4" fill="#1B3A5C" opacity=".25"/>
+  <rect x="162" y="242" width="60" height="8" rx="4" fill="#1B3A5C" opacity=".25"/>
+  <rect x="162" y="258" width="70" height="8" rx="4" fill="#1B3A5C" opacity=".25"/>
+
+  <!-- Speech bubble with a question mark -->
+  <rect x="270" y="98" width="88" height="66" rx="20" fill="#2E7D32"/>
+  <path d="M284 158 L276 178 L302 162 Z" fill="#2E7D32"/>
+  <path d="M302 119 q12 -12 25 -1 q8 9 -4 17 q-9 5 -9 14" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="314" cy="157" r="4.5" fill="#fff"/>
+</svg>

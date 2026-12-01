@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://geekinacape.com/quick-advice/">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HHY5SQGRER"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HHY5SQGRER');
+</script>
+<title>Common Issues, Quick Advice | Geek in a Cape</title>
+<meta name="description" content="Plain-English answers to common tech problems: scam texts, Wi-Fi, passwords, printers, lost files and more. Quick advice from Toby at Geek in a Cape, Shaftesbury.">
+<meta property="og:title" content="Common Issues, Quick Advice | Geek in a Cape">
+<meta property="og:description" content="Plain-English answers to common tech problems, from Toby at Geek in a Cape.">
+<meta property="og:url" content="https://geekinacape.com/quick-advice/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://geekinacape.com/assets/Geek%20in%20a%20Cape.png">
+<link rel="icon" type="image/png" href="/assets/Geek%20in%20a%20Cape.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=2026-11-30">
+<style>
+  /* ── PAGE-SPECIFIC: Quick advice ── */
+
+  /* Collapsible notes */
+  .notes-list { max-width: 780px; margin: 0 auto; }
+  .note { background: var(--white); border: 1px solid var(--border); border-radius: 8px; margin-bottom: 12px; }
+  .note[open] { border-color: var(--green-light); }
+  .note summary { cursor: pointer; list-style: none; padding: 20px 60px 20px 24px; position: relative; display: flex; align-items: center; gap: 16px; }
+  .note-icon {
+    flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--green-pale); color: var(--green);
+  }
+  .note-icon svg { width: 22px; height: 22px; }
+  .note[open] .note-icon { background: var(--green); color: #fff; }
+  .note-head { display: block; min-width: 0; }
+  .note summary::-webkit-details-marker { display: none; }
+  .note summary::after {
+    content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%);
+    font-size: 1.7rem; line-height: 1; color: var(--green); font-weight: 600;
+  }
+  .note[open] summary::after { content: "\2212"; }
+  .note-title { display: block; font-family: 'Playfair Display', serif; font-weight: 700; color: var(--navy); font-size: 1.25rem; line-height: 1.35; }
+  .note-meta { display: block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--text-light); margin-top: 4px; }
+  .note-body { padding: 0 24px 22px; }
+  .note-body p, .note-body ol { color: var(--text-mid); margin: 0 0 14px; }
+  .note-body ol { padding-left: 22px; }
+  .note-body li { margin-bottom: 8px; }
+  .note-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; border-top: 1px solid var(--border); padding-top: 16px; margin-top: 6px; }
+  .note-actions button, .note-actions a {
+    display: inline-flex; align-items: center; gap: 7px; font: inherit; font-size: 14px; font-weight: 600;
+    color: var(--navy); background: var(--cream); border: 1px solid var(--border); border-radius: 4px;
+    padding: 7px 14px; cursor: pointer; text-decoration: none;
+  }
+  .note-actions button:hover, .note-actions a:hover { border-color: var(--green); color: var(--green); }
+  .note-actions svg { width: 16px; height: 16px; }
+  .note-status { font-size: 14px; color: var(--green); overflow-wrap: anywhere; }
+  .print-only { display: none; }
+
+  /* Suggestions */
+  .suggest { text-align: center; }
+  .suggest p:not(.eyebrow) { color: var(--text-mid); max-width: 560px; margin: -12px auto 24px; }
+
+  @media (max-width: 600px) {
+    .note summary { padding: 18px 50px 18px 18px; gap: 12px; }
+    .note-icon { width: 38px; height: 38px; }
+    .note-body { padding: 0 18px 20px; }
+  }
+
+  /* Printing: just the note(s), with contact details */
+  @media print {
+    nav, .hero, .suggest, .contact, footer, .note-actions { display: none !important; }
+    body { background: #fff; font-size: 12pt; }
+    section { padding: 0; }
+    .note { border: 0; margin: 0 0 24px; break-inside: avoid; }
+    .note summary { padding: 0 0 8px; }
+    .note summary::after { display: none; }
+    .note-body { padding: 0; }
+    body.print-one .note:not(.print-me) { display: none; }
+    .print-only { display: block; color: var(--text-mid); border-top: 1px solid #ccc; padding-top: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="logo" href="/"><img src="/assets/Geek%20in%20a%20Cape.png" alt="Geek in a Cape logo"><span>Geek in a Cape</span></a>
+  <ul>
+    <li><a href="/">Welcome</a></li>
+    <li><a href="/business/">Small business and charity</a></li>
+    <li><a href="/home-users/">Home users</a></li>
+    <li><a class="current" aria-current="page" href="/quick-advice/">Quick advice</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="pill">Try it yourself</span>
+      <h1>Common issues, <em>quick advice</em></h1>
+      <p>Short, plain-English answers to the things people ask me most. A few minutes at a time. No hurry.</p>
+      <p>Click or tap a question to open it. Print it, or send it to someone who needs it.</p>
+    </div>
+    <div class="hero-art"><img src="/assets/quick-advice-illustration.svg" width="400" height="400" alt="Drawing of a phone showing a green safety shield, a speech bubble with a question mark, and a lightbulb"></div>
+  </div>
+</header>
+
+<!-- NOTES -->
+<section class="alt">
+  <div class="wrap">
+    <div class="notes-list">
+      <details class="note" id="scam-texts">
+        <summary><span class="note-icon"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span><span class="note-head"><span class="note-title" role="heading" aria-level="2">A text says it's from my bank. What do I do?</span><span class="note-meta">Staying safe · 2 minute read</span></span></summary>
+        <div class="note-body">
+          <p>Scammers are good at pretending to be your bank, the post office or the council. You do not need to be good at spotting them. You just need a habit.</p>
+          <ol>
+            <li><strong>Stop.</strong> Nothing real is so urgent it cannot wait five minutes.</li>
+            <li><strong>Do not tap the link.</strong> Not even to see where it goes.</li>
+            <li><strong>Ring the bank yourself.</strong> Use the number on the back of your bank card, or dial 159. That number puts you through to most big UK banks safely.</li>
+            <li><strong>Forward the text to 7726.</strong> It is free. Your phone company uses it to block the sender.</li>
+            <li><strong>Forward odd emails to report@phishing.gov.uk.</strong> Then delete them.</li>
+          </ol>
+          <p>Your bank will never ask for your full PIN or password. It will never ask you to move money to a "safe account". If anyone does, put the phone down.</p>
+          <p>Already tapped something? Do not panic. Ring your bank straight away. Then ring me if you would like a hand tidying up.</p>
+          <div class="note-actions">
+            <button type="button" class="print-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this</button>
+            <a class="email-note" href="#"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email this</a>
+            <button type="button" class="share-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg><span>Copy link</span></button>
+            <span class="note-status" role="status"></span>
+          </div>
+        </div>
+      </details>
+      <details class="note" id="wifi-dropping">
+        <summary><span class="note-icon"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></span><span class="note-head"><span class="note-title" role="heading" aria-level="2">Why does my Wi-Fi keep dropping?</span><span class="note-meta">Wi-Fi and broadband · 2 minute read</span></span></summary>
+        <div class="note-body">
+          <p>It is usually one of a few simple things. Try these in order.</p>
+          <ol>
+            <li><strong>Switch the router off and on.</strong> The router is the box with lights that your internet comes through. Switch it off at the wall, count to 30, then switch it back on. Give it five minutes.</li>
+            <li><strong>Check where the router lives.</strong> It works badly in a cupboard, on the floor or behind the TV. Put it somewhere central and high up, out in the open.</li>
+            <li><strong>Is it everything, or just one thing?</strong> If only your tablet struggles, switch the tablet off and on again. If everything drops, the problem is the router or the line.</li>
+            <li><strong>Ring your broadband company.</strong> There may be a fault in your area. They can also test your line.</li>
+            <li><strong>Thick walls?</strong> Old cottage walls block Wi-Fi. Ask about a "mesh" system. It is a set of small boxes you place around the house to carry the signal further.</li>
+          </ol>
+          <p>Still dropping? Ring me. I can check your line and your setup, and tell you whether anything is worth buying.</p>
+          <div class="note-actions">
+            <button type="button" class="print-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this</button>
+            <a class="email-note" href="#"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email this</a>
+            <button type="button" class="share-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg><span>Copy link</span></button>
+            <span class="note-status" role="status"></span>
+          </div>
+        </div>
+      </details>
+      <details class="note" id="passwords">
+        <summary><span class="note-icon"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3L21 2"/><path d="M16 7l3 3"/><path d="M18.5 4.5l2 2"/></svg></span><span class="note-head"><span class="note-title" role="heading" aria-level="2">I can't remember my passwords.</span><span class="note-meta">Staying safe · 2 minute read</span></span></summary>
+        <div class="note-body">
+          <p>Nobody can remember dozens of passwords. You are not meant to. Here is a simpler way.</p>
+          <ol>
+            <li><strong>Look after your email password first.</strong> Your email is like a master key. Anyone who gets into it can reset your other passwords. So give your email its own password, and use it nowhere else.</li>
+            <li><strong>Use three random words.</strong> Pick three words that have nothing to do with each other, and run them together. They are easy to remember and hard to guess. Government security experts recommend it.</li>
+            <li><strong>Let your phone help, if you like.</strong> When your phone or computer offers to save a password, it is safe to say yes. Next time, it fills it in for you.</li>
+            <li><strong>Writing them down is fine.</strong> A password book is far safer than one password used everywhere. Keep it at home, away from the computer, and never carry it with you.</li>
+          </ol>
+          <p>Want a hand sorting them out? Ring me, and we can do it together.</p>
+          <div class="note-actions">
+            <button type="button" class="print-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this</button>
+            <a class="email-note" href="#"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email this</a>
+            <button type="button" class="share-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg><span>Copy link</span></button>
+            <span class="note-status" role="status"></span>
+          </div>
+        </div>
+      </details>
+      <details class="note" id="new-phone-photos">
+        <summary><span class="note-icon"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></span><span class="note-head"><span class="note-title" role="heading" aria-level="2">New phone. Where are my photos?</span><span class="note-meta">Phones and tablets · 2 minute read</span></span></summary>
+        <div class="note-body">
+          <p>Your photos are almost always safe. They are usually stored in your account, not just on the old phone.</p>
+          <ol>
+            <li><strong>Sign in with the same account.</strong> On an iPhone, that is your Apple ID: the email address you use with Apple. On an Android phone, it is your Google account: usually your Gmail address.</li>
+            <li><strong>On an iPhone,</strong> open Settings. Tap your name at the top, then iCloud, then Photos. Make sure it is switched on.</li>
+            <li><strong>On an Android phone,</strong> open the Google Photos app. Your photos should start to appear there.</li>
+            <li><strong>Give it time.</strong> Thousands of photos can take hours to arrive. Leave the new phone plugged in and on Wi-Fi overnight.</li>
+            <li><strong>Keep the old phone.</strong> Do not wipe it, sell it or trade it in until you are sure everything has come across.</li>
+          </ol>
+          <p>Still missing? Ring me before you do anything drastic. Lost photos can often be found.</p>
+          <div class="note-actions">
+            <button type="button" class="print-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this</button>
+            <a class="email-note" href="#"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email this</a>
+            <button type="button" class="share-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg><span>Copy link</span></button>
+            <span class="note-status" role="status"></span>
+          </div>
+        </div>
+      </details>
+      <details class="note" id="video-calls">
+        <summary><span class="note-icon"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span><span class="note-head"><span class="note-title" role="heading" aria-level="2">How do I video call the family?</span><span class="note-meta">Email, photos and video calls · 2 minute read</span></span></summary>
+        <div class="note-body">
+          <p>If you can make a phone call, you can make a video call. The easiest way is usually the app your family already uses.</p>
+          <ol>
+            <li><strong>WhatsApp.</strong> Open your chat with the person. Tap the small video camera symbol at the top.</li>
+            <li><strong>FaceTime.</strong> If you both have an iPhone or iPad, open their contact and tap FaceTime.</li>
+            <li><strong>Zoom.</strong> If someone sends you a Zoom link, tap it. The first time, it will offer you the free Zoom app, or let you join in your web browser.</li>
+            <li><strong>Prop it up.</strong> Lean the phone or tablet against something, so your hands are free.</li>
+            <li><strong>Face the light.</strong> Sit with a window in front of you, not behind you, so they can see your face.</li>
+            <li><strong>Use Wi-Fi if you can.</strong> Video calls use a lot of data, and Wi-Fi is usually steadier.</li>
+          </ol>
+          <p>Want to practise first? Ring me, and we can do a test call together.</p>
+          <div class="note-actions">
+            <button type="button" class="print-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this</button>
+            <a class="email-note" href="#"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email this</a>
+            <button type="button" class="share-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg><span>Copy link</span></button>
+            <span class="note-status" role="status"></span>
+          </div>
+        </div>
+      </details>
+      <details class="note" id="slow-computer">
+        <summary><span class="note-icon"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><path d="M12 7v3l2 1"/></svg></span><span class="note-head"><span class="note-title" role="heading" aria-level="2">My computer is so slow.</span><span class="note-meta">Phones, tablets and laptops · 2 minute read</span></span></summary>
+        <div class="note-body">
+          <p>Computers slow down for a handful of common reasons. You can fix most of them yourself.</p>
+          <ol>
+            <li><strong>Restart it properly, once a week.</strong> Closing the lid is not a restart. On Windows, click the Start button, then the power symbol, then Restart. On a Mac, click the apple in the top left corner, then Restart.</li>
+            <li><strong>Say yes to updates.</strong> They fix problems as well as making the computer safer. Let them finish, even if it takes a while.</li>
+            <li><strong>Close what you are not using.</strong> Lots of open windows and web pages slow everything down.</li>
+            <li><strong>Clear out some space.</strong> A computer that is nearly full slows down. Delete old files and downloads you no longer need.</li>
+            <li><strong>Ignore "speed up your PC" pop-ups.</strong> They are often scams. Never pay for them or install them.</li>
+          </ol>
+          <p>Still crawling? It may be age, or something that needs a closer look. Ring me, and I will say whether it is worth fixing.</p>
+          <div class="note-actions">
+            <button type="button" class="print-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this</button>
+            <a class="email-note" href="#"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email this</a>
+            <button type="button" class="share-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg><span>Copy link</span></button>
+            <span class="note-status" role="status"></span>
+          </div>
+        </div>
+      </details>
+      <details class="note" id="lost-file">
+        <summary><span class="note-icon"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h5"/><polyline points="14 2 14 8 20 8"/><path d="M20 8v3"/><circle cx="17" cy="17" r="3"/><line x1="21" y1="21" x2="19.2" y2="19.2"/></svg></span><span class="note-head"><span class="note-title" role="heading" aria-level="2">Help! My file has disappeared.</span><span class="note-meta">Computers · 2 minute read</span></span></summary>
+        <div class="note-body">
+          <p>Do not panic. A missing file is usually still on the computer. It has just been put somewhere unexpected.</p>
+          <ol>
+            <li><strong>Look in the bin.</strong> On Windows, double-click the Recycle Bin on your desktop. On a Mac, click the Bin at the end of the row of icons along the bottom. If your file is there, right-click it and choose Restore, or Put Back on a Mac.</li>
+            <li><strong>Search for it.</strong> On Windows, type part of the file's name into the search box next to the Start button. On a Mac, hold the Command key and press the space bar, then type the name.</li>
+            <li><strong>Check your recent files.</strong> Open the program you used, such as Word. Click File, then Open. Your recent files are listed there.</li>
+            <li><strong>Check the Downloads folder.</strong> Things you save from emails and websites usually go there.</li>
+          </ol>
+          <p>Still gone, and it matters? Stop using the computer and ring me. The sooner we look, the better the chance of getting it back.</p>
+          <div class="note-actions">
+            <button type="button" class="print-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this</button>
+            <a class="email-note" href="#"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email this</a>
+            <button type="button" class="share-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg><span>Copy link</span></button>
+            <span class="note-status" role="status"></span>
+          </div>
+        </div>
+      </details>
+      <details class="note" id="printer">
+        <summary><span class="note-icon"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span><span class="note-head"><span class="note-title" role="heading" aria-level="2">My printer won't print.</span><span class="note-meta">Printers · 2 minute read</span></span></summary>
+        <div class="note-body">
+          <p>Printers are fussy, but most problems have a simple cause. Work down this list.</p>
+          <ol>
+            <li><strong>Check the simple things.</strong> Is it switched on? Is there paper in the tray? Is a light flashing, or is there a message on its screen?</li>
+            <li><strong>Switch everything off and on.</strong> Turn off the printer, wait 30 seconds, and turn it back on. Then restart the computer. This also clears any page that got stuck and is blocking the rest.</li>
+            <li><strong>Check the ink.</strong> Many printers refuse to print anything when one colour runs out, even in black and white.</li>
+            <li><strong>Check the Wi-Fi.</strong> A wireless printer can lose its connection after a new router, or after the router restarts. It needs to be on the same Wi-Fi as your computer.</li>
+            <li><strong>Try the printer maker's free app.</strong> HP Smart, Canon PRINT and Epson Smart Panel can often find the problem and fix it for you.</li>
+          </ol>
+          <p>Still stuck? Ring me. Printers are something I help with often.</p>
+          <div class="note-actions">
+            <button type="button" class="print-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this</button>
+            <a class="email-note" href="#"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email this</a>
+            <button type="button" class="share-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg><span>Copy link</span></button>
+            <span class="note-status" role="status"></span>
+          </div>
+        </div>
+      </details>
+      <details class="note" id="smart-speakers">
+        <summary><span class="note-icon"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9.5 14.5a3.5 3.5 0 0 1 5 0"/><path d="M7.5 12.3a6.5 6.5 0 0 1 9 0"/><line x1="12" y1="17.5" x2="12.01" y2="17.5"/></svg></span><span class="note-head"><span class="note-title" role="heading" aria-level="2">Should I try Alexa or a smart speaker?</span><span class="note-meta">Smart home · 2 minute read</span></span></summary>
+        <div class="note-body">
+          <p>A smart speaker is a speaker you talk to. You ask a question out loud, and it answers. Amazon's is called Alexa, on its Echo speakers. Google's version is called Google Home.</p>
+          <p>Good things to try first:</p>
+          <ol>
+            <li><strong>The weather.</strong> "Alexa, what's the weather today?"</li>
+            <li><strong>Reminders.</strong> "Alexa, remind me to take my medicine at 9 o'clock."</li>
+            <li><strong>The radio.</strong> "Alexa, play BBC Radio 4."</li>
+            <li><strong>Timers.</strong> "Alexa, set a timer for 10 minutes." Handy in the kitchen.</li>
+            <li><strong>A first smart home step.</strong> A smart plug lets you switch a lamp on and off by voice. They are cheap and easy to set up.</li>
+          </ol>
+          <p><strong>Before you buy:</strong> you need Wi-Fi at home, and a smartphone with the free Alexa or Google Home app to set it up.</p>
+          <p><strong>Is it listening all the time?</strong> It waits to hear its name before it does anything. There is also a button on top to switch the microphone off.</p>
+          <p>Want help choosing one or setting it up? Ring me.</p>
+          <div class="note-actions">
+            <button type="button" class="print-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this</button>
+            <a class="email-note" href="#"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email this</a>
+            <button type="button" class="share-note"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg><span>Copy link</span></button>
+            <span class="note-status" role="status"></span>
+          </div>
+        </div>
+      </details>
+      <p class="print-only">From Toby Carson at Geek in a Cape · 07460 806488 · geekinacape.com</p>
+    </div>
+  </div>
+</section>
+
+<!-- SUGGESTIONS -->
+<section class="suggest">
+  <div class="narrow">
+    <p class="eyebrow">Your questions</p>
+    <h2>What should I <em>answer next?</em></h2>
+    <p>Tell me the tech problem you keep running into. If other people ask it too, I will write it up here.</p>
+    <a class="btn btn-primary suggest-link" href="#contact">Suggest a topic</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>Let's have a conversation</h2>
+    <p class="lead">If something here sounds like you, ring me. A chat costs nothing. I aim to reply within 24 hours.</p>
+    <a class="phone" href="tel:07460806488"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>07460 806488</a>
+    <a class="email" href="mailto:reachingout@geekinacape.com"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>reachingout@geekinacape.com</a>
+    <ul class="ways">
+      <li><a href="https://wa.me/447460806488" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>WhatsApp</a></li>
+      <li><a href="https://www.linkedin.com/in/toby-carson-63144135" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="ico-line" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="8" y1="11" x2="8" y2="17"/><circle cx="8" cy="7.6" r=".6"/><path d="M12 17v-6M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg></span>LinkedIn</a></li>
+      <li><a href="https://maps.app.goo.gl/ZpUoMKBSmkdafyEW9" target="_blank" rel="noopener noreferrer"><span class="ico ico-g"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M43.6 20.5H42V20H24v8h11.3C33.7 32.1 29.3 35 24 35c-6.1 0-11-4.9-11-11s4.9-11 11-11c2.8 0 5.3 1 7.2 2.8l5.7-5.7C33.8 7.1 29.1 5 24 5 12.9 5 4 13.9 4 25s8.9 20 20 20 20-8.9 20-20c0-1.5-.2-3-.4-4.5z" fill="#FFC107"/><path d="M6.3 14.7l6.6 4.8C14.5 16 19 13 24 13c2.8 0 5.3 1 7.2 2.8l5.7-5.7C33.8 7.1 29.1 5 24 5c-7.7 0-14.4 4.4-17.7 9.7z" fill="#FF3D00"/><path d="M24 45c5 0 9.6-1.9 13.1-5l-6.1-5.2C29.2 36.5 26.7 37.5 24 37.5c-5.2 0-9.6-2.9-11.3-7l-6.5 5C9.5 40.6 16.2 45 24 45z" fill="#4CAF50"/><path d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.4 4.2-4.4 5.5l6.1 5.2C41.1 35.3 44 30.6 44 25c0-1.5-.2-3-.4-4.5z" fill="#1976D2"/></svg></span>Google</a></li>
+    </ul>
+    <h3 class="form-title">Or send a message</h3>
+    <form action="https://formspree.io/f/mzdylweg" method="POST">
+      <input type="hidden" name="source" id="source" value="">
+      <input type="hidden" name="_subject" id="subject" value="New enquiry from geekinacape.com (Quick advice)">
+      <div><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="How should I address you?" required></div>
+      <div><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="your@email.com" required></div>
+      <div><label for="enquiry">Who is it for?</label>
+        <select id="enquiry" name="enquiry">
+          <option value="" selected>Choose one</option>
+          <option>Myself at home</option>
+          <option>Someone I care for</option>
+          <option>My small business</option>
+          <option>My charity</option>
+        </select></div>
+      <div><label for="message">Tell me a little more</label><textarea id="message" name="message" placeholder="Not sure what you need? Tell me what is frustrating you. No need to be technical."></textarea></div>
+      <button class="btn btn-primary" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Geek in a Cape · 'Spiring Solutions</p>
+  <p>Serving Shaftesbury, Gillingham, Mere, Tisbury, Salisbury and the villages around them.</p>
+  <p><a href="/terms-of-engagement.html">Terms of Engagement</a></p>
+  <p>© 2026 Toby Carson</p>
+</footer>
+
+<script>
+// Notes: open from a shared link, print one note, email or share a link.
+(function () {
+  var notes = [].slice.call(document.querySelectorAll('.note'));
+  var canShare = !!navigator.share;
+  var saved = null;
+
+  function openFromHash() {
+    var n = location.hash && document.getElementById(location.hash.slice(1));
+    if (n && n.classList.contains('note')) { n.open = true; n.scrollIntoView({ block: 'start' }); }
+  }
+  function openForPrint() {
+    saved = notes.map(function (n) { return n.open; });
+    var one = document.querySelector('.note.print-me');
+    notes.forEach(function (n) { if (!one || n === one) n.open = true; });
+  }
+  window.addEventListener('beforeprint', function () { if (!saved) openForPrint(); });
+  window.addEventListener('afterprint', function () {
+    if (saved) notes.forEach(function (n, k) { n.open = saved[k]; });
+    saved = null;
+    document.body.classList.remove('print-one');
+    notes.forEach(function (n) { n.classList.remove('print-me'); });
+  });
+
+  notes.forEach(function (n) {
+    var title = n.querySelector('.note-title').textContent;
+    var url = location.origin + location.pathname + '#' + n.id;
+    var status = n.querySelector('.note-status');
+
+    n.querySelector('.print-note').addEventListener('click', function () {
+      n.classList.add('print-me');
+      document.body.classList.add('print-one');
+      openForPrint();
+      window.print();
+    });
+
+    n.querySelector('.email-note').href = 'mailto:?subject=' + encodeURIComponent(title) +
+      '&body=' + encodeURIComponent('I thought this might help:\n\n' + title + '\n' + url);
+
+    var share = n.querySelector('.share-note');
+    if (canShare) share.querySelector('span').textContent = 'Share';
+    share.addEventListener('click', function () {
+      if (canShare) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(
+          function () { status.textContent = 'Link copied. Paste it into a message.'; },
+          function () { status.textContent = url; });
+      } else { status.textContent = url; }
+    });
+  });
+
+  var suggest = document.querySelector('.suggest-link');
+  if (suggest) suggest.addEventListener('click', function () {
+    var box = document.getElementById('message');
+    if (box && !box.value) box.value = 'A topic I would like quick advice on: ';
+  });
+
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
+})();
+
+// Tag enquiries from tracked links, e.g. geekinacape.com/quick-advice/?ref=qr-flyer
+(function () {
+  var ref = (new URLSearchParams(window.location.search).get('ref') || '')
+    .replace(/[^a-z0-9-]/gi, '').slice(0, 40);
+  if (!ref) return;
+  document.getElementById('source').value = ref;
+  document.getElementById('subject').value = 'Website enquiry (' + ref + ')';
+})();
+</script>
+</body>
+</html>

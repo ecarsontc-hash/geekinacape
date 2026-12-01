@@ -4,22 +4,49 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms of Engagement | Geek in a Cape</title>
-  <meta name="description" content="Terms of Engagement for Geek in a Cape — how we work together, clearly and fairly explained.">
+  <meta name="description" content="Terms of Engagement for Geek in a Cape: how we work together, clearly and fairly explained.">
+  <link rel="icon" type="image/png" href="/assets/Geek%20in%20a%20Cape.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="/assets/style.css?v=2026-11-30">
   <style>
     /* ── PAGE-SPECIFIC ── */
-    main { max-width: 860px; margin: 0 auto; padding: 3rem 2rem 5rem; }
+    main { max-width: 860px; margin: 0 auto; padding: 3rem 20px 5rem; }
 
+    /* Note box (left green border) */
+    .note-box {
+      background: var(--white); border: 1px solid var(--border);
+      border-left: 4px solid var(--green); border-radius: 0 8px 8px 0;
+      padding: 1.5rem 1.75rem; margin-bottom: 2.5rem;
+    }
+    .note-box h2 { font-size: 1.15rem; text-align: left; margin: 0 0 .6rem; }
+    .note-box p { font-size: .95rem; color: var(--text-mid); line-height: 1.75; margin: 0 0 .5rem; }
+    .note-box p:last-child { margin-bottom: 0; }
+
+    /* Embedded Google Doc */
+    .embed-wrapper {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: 10px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,.06);
+    }
+    .embed-header {
+      background: var(--navy); padding: 1rem 1.5rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+    }
+    .embed-header span { color: rgba(255,255,255,.75); font-size: .85rem; }
+    .embed-open-link {
+      color: var(--green-light); font-size: .85rem; font-weight: 600; text-decoration: none;
+      display: flex; align-items: center; gap: 5px; white-space: nowrap;
+    }
+    .embed-open-link:hover { opacity: .8; }
+    .embed-open-link svg { width: 14px; height: 14px; }
     .doc-iframe-container iframe {
       width: 100%; border: none; display: block;
       height: 85vh; min-height: 640px;
     }
 
     @media (max-width: 640px) {
-      main { padding: 2rem 1.25rem 4rem; }
+      main { padding: 2rem 16px 4rem; }
       .doc-iframe-container iframe { height: 75vh; }
     }
   </style>
@@ -28,36 +55,34 @@
 
   <!-- NAV -->
   <nav>
-    <a href="https://geekinacape.com" class="nav-logo">
-      <img src="https://geekinacape.com/assets/Geek%20in%20a%20Cape.png" alt="Geek in a Cape">
-    </a>
-    <a href="https://geekinacape.com" class="nav-back">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="15 18 9 12 15 6"/>
-      </svg>
-      Back to main site
-    </a>
+    <a class="logo" href="/"><img src="/assets/Geek%20in%20a%20Cape.png" alt="Geek in a Cape logo"><span>Geek in a Cape</span></a>
+    <ul>
+      <li><a href="/">Welcome</a></li>
+      <li><a href="/business/">Small business and charity</a></li>
+      <li><a href="/home-users/">Home users</a></li>
+      <li><a href="/quick-advice/">Quick advice</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
   </nav>
 
   <!-- HERO -->
-  <section class="hero">
+  <header class="hero center">
     <div class="hero-inner">
       <div class="hero-text">
-        <div class="hero-eyebrow">Working together</div>
+        <span class="pill">Working together</span>
         <h1>Terms of <em>Engagement</em></h1>
-        <p>These terms set out how we work together — written in plain English, intended to be fair to both of us, and designed to be the beginning of a good working relationship rather than a substitute for one.</p>
+        <p>These terms set out how we work together. They are written in plain English and meant to be fair to both of us. They are the start of a good working relationship, not a substitute for one.</p>
       </div>
-      <img src="https://geekinacape.com/assets/Geek%20in%20a%20Cape.png" alt="Geek in a Cape" class="hero-logo">
     </div>
-  </section>
+  </header>
 
   <!-- MAIN -->
   <main>
 
     <div class="note-box">
       <h2>A note on these terms</h2>
-      <p>If something here doesn't fit your situation, or if anything is unclear, please just ask — I'd rather have a conversation than leave anything unspoken. These terms may be updated over time; the version in force will always be the one shared with you directly.</p>
-      <p>To save a copy, use the <strong>Open in Google Docs</strong> link above the document — from there you can download as PDF or Word.</p>
+      <p>If something here doesn't fit your situation, or if anything is unclear, please just ask. I'd rather have a conversation than leave anything unspoken. These terms may be updated over time; the version in force will always be the one shared with you directly.</p>
+      <p>To save a copy, use the <strong>Open in Google Docs</strong> link above the document. From there you can download as PDF or Word.</p>
     </div>
 
     <div class="embed-wrapper">
@@ -75,7 +100,7 @@
       <div class="doc-iframe-container">
         <iframe
           src="https://docs.google.com/document/d/e/2PACX-1vRGYof4Pb8vrG5JJVTbaxBa6eLvKiQ3Kd112m-l865sgiTnX4kijR5k9UyOlzlO0g/pub?embedded=true"
-          title="Geek in a Cape — Terms of Engagement"
+          title="Geek in a Cape: Terms of Engagement"
           loading="lazy">
         </iframe>
       </div>
@@ -85,10 +110,10 @@
 
   <!-- FOOTER -->
   <footer>
-    <div class="footer-logo">
-      <img src="https://geekinacape.com/assets/Geek%20in%20a%20Cape.png" alt="Geek in a Cape">
-    </div>
-    <p>© 2026 Toby Carson &nbsp;·&nbsp; <a href="https://geekinacape.com">geekinacape.com</a></p>
+    <p>Geek in a Cape · 'Spiring Solutions</p>
+    <p>Serving Shaftesbury, Gillingham, Mere, Tisbury, Salisbury and the villages around them.</p>
+    <p><a href="/terms-of-engagement.html">Terms of Engagement</a></p>
+    <p>© 2026 Toby Carson</p>
   </footer>
 
 </body>
