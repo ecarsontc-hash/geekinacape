@@ -20,10 +20,11 @@
 <meta property="og:url" content="https://geekinacape.com/business/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://geekinacape.com/assets/Geek%20in%20a%20Cape.png">
-<link rel="icon" type="image/png" href="/assets/Geek%20in%20a%20Cape.png">
+<link rel="icon" type="image/png" href="/assets/img/logo-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=2026-12-01">
+<link rel="stylesheet" href="/assets/style.css?v=2026-12-01b">
 <style>
   /* ── PAGE-SPECIFIC: Small business and charity ── */
 
@@ -76,8 +77,8 @@
   .slides-btn:hover { background: var(--green); color: #fff; }
   .slides-btn.prev { left: -19px; }
   .slides-btn.next { right: -19px; }
-  .slides-dots { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
-  .slides-dots button { width: 10px; height: 10px; border-radius: 50%; border: 0; padding: 0; background: #c8c4be; cursor: pointer; }
+  .slides-dots { display: flex; justify-content: center; gap: 0; margin-top: 6px; }
+  .slides-dots button { width: 26px; height: 26px; border-radius: 50%; border: 0; padding: 8px; background: #c8c4be; background-clip: content-box; cursor: pointer; }
   .slides-dots button[aria-current="true"] { background: var(--green-light); }
   @media (max-width: 600px) { .slides-btn { display: none; } }
   @media (prefers-reduced-motion: reduce) { .slides-track { scroll-behavior: auto; } }
@@ -154,7 +155,7 @@
 
 <!-- NAV -->
 <nav>
-  <a class="logo" href="/"><img src="/assets/Geek%20in%20a%20Cape.png" alt="Geek in a Cape logo"><span>Geek in a Cape</span></a>
+  <a class="logo" href="/"><img src="/assets/img/logo-96.webp" width="46" height="46" alt="Geek in a Cape logo"><span>Geek in a Cape</span></a>
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
   <ul id="site-menu">
     <li><a href="/">Welcome</a></li>
@@ -164,6 +165,7 @@
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
+<main>
 
 <!-- HERO -->
 <header class="hero">
@@ -173,13 +175,13 @@
       <h1>Too big to do it yourself. <em>Too small for your own tech department.</em></h1>
       <p>Honest IT support and technology advice for small businesses and charities across Dorset, Wiltshire and the South West.</p>
       <p>Someone you can ring, who already knows how you work.</p>
-      <p class="cred"><img src="/assets/OxfordAIBadge.png" width="46" height="46" alt="">Oxford Saïd AI Programme · 25 years in education</p>
+      <p class="cred"><img src="/assets/img/oxford-badge-96.webp" width="46" height="46" alt="">Oxford Saïd AI Programme · 25 years in education</p>
       <div class="cta">
         <a class="btn btn-primary" href="#contact">Reach out for a free chat</a>
         <a class="btn btn-secondary" href="#how">See how it works</a>
       </div>
     </div>
-    <div class="hero-logo"><img src="/assets/Geek%20in%20a%20Cape.png" alt="Geek in a Cape logo: 'Spiring Solutions"></div>
+    <div class="hero-logo"><img src="/assets/img/logo-512.webp" width="512" height="512" alt="Geek in a Cape logo: 'Spiring Solutions"></div>
   </div>
 </header>
 
@@ -210,7 +212,7 @@
         <p>Everyone is talking about AI. Most small teams do not know where to start, or whether they should.</p>
         <p>I completed the Oxford Artificial Intelligence Programme at Saïd Business School. I can tell you plainly what AI is good for in an organisation your size, and what it is not.</p>
       </div>
-      <img src="/assets/OxfordAIBadge.png" width="180" height="180" alt="University of Oxford, Saïd Business School Online Programme badge">
+      <img src="/assets/img/oxford-badge-360.webp" width="180" height="180" alt="University of Oxford, Saïd Business School Online Programme badge">
     </div>
     <div class="three">
       <div class="card"><h3>Where it helps</h3><p>Drafting letters and newsletters, summarising long documents, and taking the drudge out of admin. Often with tools you already pay for.</p></div>
@@ -234,12 +236,12 @@
       </div>
       <div class="slides" role="region" aria-roledescription="carousel" aria-label="Geek in a Cape adverts">
         <div class="slides-track">
-          <img src="/assets/ads/6.png" width="760" height="760" alt="Too small for a tech department? Too big to do it alone?">
-          <img src="/assets/ads/4.png" width="760" height="760" loading="lazy" alt="I keep my client list small. That's the point.">
-          <img src="/assets/ads/3.png" width="760" height="760" loading="lazy" alt="The tech advisor who knows your business">
-          <img src="/assets/ads/1.png" width="760" height="760" loading="lazy" alt="Technology sorted. Quietly, reliably, without jargon.">
-          <img src="/assets/ads/2.png" width="760" height="760" loading="lazy" alt="Good technology advice is four things">
-          <img src="/assets/ads/5.png" width="760" height="760" loading="lazy" alt="What if you had a geek you could just ask?">
+          <img src="/assets/ads/6.webp" width="760" height="760" alt="Too small for a tech department? Too big to do it alone?">
+          <img src="/assets/ads/4.webp" width="760" height="760" loading="lazy" alt="I keep my client list small. That's the point.">
+          <img src="/assets/ads/3.webp" width="760" height="760" loading="lazy" alt="The tech advisor who knows your business">
+          <img src="/assets/ads/1.webp" width="760" height="760" loading="lazy" alt="Technology sorted. Quietly, reliably, without jargon.">
+          <img src="/assets/ads/2.webp" width="760" height="760" loading="lazy" alt="Good technology advice is four things">
+          <img src="/assets/ads/5.webp" width="760" height="760" loading="lazy" alt="What if you had a geek you could just ask?">
         </div>
         <button class="slides-btn prev" type="button" aria-label="Previous advert">‹</button>
         <button class="slides-btn next" type="button" aria-label="Next advert">›</button>
@@ -384,6 +386,8 @@
 </section>
 
 <!-- FOOTER -->
+</main>
+
 <footer>
   <p>Geek in a Cape · 'Spiring Solutions</p>
   <p>Serving Shaftesbury, Gillingham, Mere, Tisbury, Salisbury and the villages around them.</p>
