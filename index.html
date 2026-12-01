@@ -24,15 +24,15 @@
 <link rel="icon" type="image/png" href="/assets/img/logo-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=2026-12-01b">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=2026-12-01c">
 <style>
   /* ── PAGE-SPECIFIC: Welcome ── */
 
   /* Hero stats */
   .stats { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; margin-top: 40px; }
   .stats div { display: flex; flex-direction: column; }
-  .stats strong { font-family: 'Playfair Display', serif; color: var(--green-light); font-size: 1.7rem; line-height: 1.1; }
+  .stats strong { font-family: 'Playfair Display', 'Playfair Fallback', serif; color: var(--green-light); font-size: 1.7rem; line-height: 1.1; }
   .stats span { font-size: 13px; color: #b9c6d6; letter-spacing: .04em; }
   .stats .gbadge {
     background: var(--green); color: #fff; font-weight: 600; font-size: 14px;
@@ -47,8 +47,8 @@
 
   /* About */
   .about p:not(.eyebrow) { color: var(--text-mid); margin: 0 0 20px; }
-  .about p.lead { font-family: 'Playfair Display', serif; font-size: 1.35rem; line-height: 1.5; color: var(--navy); }
-  .about p.turn { font-family: 'Playfair Display', serif; font-size: 1.25rem; color: var(--navy); border-left: 3px solid var(--green); padding-left: 18px; margin: 32px 0; }
+  .about p.lead { font-family: 'Playfair Display', 'Playfair Fallback', serif; font-size: 1.35rem; line-height: 1.5; color: var(--navy); }
+  .about p.turn { font-family: 'Playfair Display', 'Playfair Fallback', serif; font-size: 1.25rem; color: var(--navy); border-left: 3px solid var(--green); padding-left: 18px; margin: 32px 0; }
   .badges { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 34px; }
   .badge { border: 1px solid var(--border); background: var(--white); border-radius: 20px; padding: 6px 14px; font-size: 14px; color: var(--navy); font-weight: 600; }
   .badge img { height: 22px; width: 22px; vertical-align: middle; margin-right: 8px; border-radius: 50%; }
