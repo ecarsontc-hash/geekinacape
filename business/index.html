@@ -77,8 +77,8 @@
   .slides-btn:hover { background: var(--green); color: #fff; }
   .slides-btn.prev { left: -19px; }
   .slides-btn.next { right: -19px; }
-  .slides-dots { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
-  .slides-dots button { width: 10px; height: 10px; border-radius: 50%; border: 0; padding: 0; background: #c8c4be; cursor: pointer; }
+  .slides-dots { display: flex; justify-content: center; gap: 0; margin-top: 6px; }
+  .slides-dots button { width: 26px; height: 26px; border-radius: 50%; border: 0; padding: 8px; background: #c8c4be; background-clip: content-box; cursor: pointer; }
   .slides-dots button[aria-current="true"] { background: var(--green-light); }
   @media (max-width: 600px) { .slides-btn { display: none; } }
   @media (prefers-reduced-motion: reduce) { .slides-track { scroll-behavior: auto; } }
